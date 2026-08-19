@@ -1,89 +1,55 @@
+<div align="center">
 
-             👋 Hi, I'm Abdelrahman Elsayed
+# 👋 Hi, I'm Abdelrahman Elsayed
 
-      🚀 Aspiring Data Engineer | Python | SQL
+### 🚀 Aspiring Data Engineer | Python | SQL | Data Engineering
 
-       [Typing Animation]
-       Aspiring Data Engineer
-       Python | SQL | Pandas
-       ETL | Data Analysis | Databases
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Aspiring+Data+Engineer;Python+%7C+SQL+%7C+Pandas;ETL+%7C+Data+Analysis+%7C+Databases;Building+Projects+%26+Learning+Every+Day" />
+</p>
 
-        [ GitHub ] [ LinkedIn ]
+<p>
+  <a href="https://github.com/ae6340915-lang">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/mynetwork/grow/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
 
-────────────────────────────────────────────
+</div>
 
-👨‍💻 About Me
+---
 
-🎓 Computer Science student...
-💻 I enjoy working with data...
-🔄 Currently focusing on ETL...
+## 👨‍💻 About Me
 
-────────────────────────────────────────────
+🎓 Computer Science student passionate about **Data Engineering and Data Analytics**.
 
-🧠 What I'm Learning
+💻 I enjoy working with data, databases, Python, and SQL to build practical solutions.
 
-Python
-  ↓
-Pandas
-  ↓
-SQL
-  ↓
-ETL
-  ↓
-Data Warehousing
-  ↓
-Big Data
+🔄 Currently focusing on **ETL pipelines, data cleaning, data processing, and database systems**.
 
-────────────────────────────────────────────
+🚀 My goal is to become a professional **Data Engineer** and build scalable, reliable data solutions.
 
-🛠️ Tech Stack
+🌱 Always learning, building projects, and improving my technical skills.
 
+---
+
+## 🧠 What I'm Learning
+
+```text
 🐍 Python
-
-🗄️ MySQL | PostgreSQL | SQLite | Oracle
-
-📊 Pandas | NumPy | Power BI
-
-⚙️ Git | GitHub | VS Code | Docker
-
-────────────────────────────────────────────
-
-🚀 Featured Projects
-
-📊 Sales Data Analysis
-
-🏢 Employee Database Management System
-
-⚽ Football Ticket Booking System
-
-────────────────────────────────────────────
-
-📈 My Data Engineering Roadmap
-
-✓ Python
-✓ SQL
-✓ Git
-✓ Databases
-□ ETL
-□ Airflow
-□ Docker
-□ Spark
-□ Cloud
-
-────────────────────────────────────────────
-
-📊 GitHub Statistics
-
-        [ GitHub Stats ] [ Top Languages ]
-
-🔥 GitHub Streak
-
-────────────────────────────────────────────
-
-🎯 2026 Goals
-
-────────────────────────────────────────────
-
-🤝 Let's Connect
-
-       [ GitHub ] [ LinkedIn ]
+   ↓
+🐼 Pandas
+   ↓
+🗄️ SQL & Databases
+   ↓
+🧹 Data Cleaning
+   ↓
+🔄 ETL Pipelines
+   ↓
+🏗️ Data Warehousing
+   ↓
+⚡ Big Data
+   ↓
+☁️ Cloud Data Engineering
